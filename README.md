@@ -7,7 +7,7 @@ This repository contains my HTML assignment where I have practiced:
 - Understanding the basic structure of an HTML page
 
 ## Files
-- `index.html` → Main HTML file of the assignment
+- `html-assignment.html` → Main HTML file of the assignment
 
 ## How to View
 1. Download or clone the repository
